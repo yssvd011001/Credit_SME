@@ -54,24 +54,7 @@ Streamlit SaaS Dashboard
 
 ---
 
-## Project Structure
 
-```
-sme_credit_saas/
-├── data_generator.py      # Synthetic SME transaction generator
-├── feature_engine.py      # 20+ feature computation from transactions
-├── scoring_engine.py      # Three GBM scoring models + ensemble
-├── risk_monitor.py        # Early warning system (30-day rolling)
-├── main.py                # Full pipeline — generates all outputs
-├── dashboard.py           # Multi-page Streamlit SaaS dashboard
-├── data/
-│   ├── scored_portfolio.csv  # All SMEs with scores and decisions
-│   ├── early_warnings.csv    # Deterioration alerts
-│   └── features.csv          # Engineered feature matrix
-└── README.md
-```
-
----
 
 ## Quickstart
 
@@ -91,16 +74,14 @@ pip install pandas numpy scikit-learn xgboost shap imbalanced-learn \
 
 ### 3. Run the full pipeline
 
-```bash
-python main.py
-```
+run credit_risk.ipynb in jupyter notebook
 
 Generates 300 synthetic SMEs with 12 months of transaction history each, engineers features, trains three scoring engines, scores the portfolio, runs early warning, and saves all CSVs to `data/`.
 
 ### 4. Launch the dashboard
 
 ```bash
-streamlit run dashboard.py
+streamlit run credit_risk_app.py
 ```
 
 Opens at `http://localhost:8501`.
@@ -314,6 +295,6 @@ OCEN is building a credit protocol layer on top of India Stack. Transaction-base
 ## Author
 
 **Deeraj**
-PGDM-BFS, IMT Ghaziabad (Batch 2025–27)
+PGDM, IMT Ghaziabad (Batch 2025–27)
 B.Tech Mechanical Engineering, NIT Calicut
 [LinkedIn](https://linkedin.com/in/your-profile) · [GitHub](https://github.com/your-username)
